@@ -93,3 +93,8 @@ El reporte en Power BI contiene:
 4. Ejecutar el Notebook_ETL.
 5. Verificar la creación de las tablas Gold.
 6. Abrir el archivo Power BI y actualizar la conexión.
+
+
+## Prueba Git
+
+Este cambio es para practicar Git.
