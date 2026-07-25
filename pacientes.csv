@@ -1,0 +1,7 @@
+id_paciente,tipo_doc,numero_doc,nombre,apellido,fecha_nacimiento,sexo,ciudad,eps
+1,CC,1001,Ana,Gomez,1985-04-12,F,Bogotá,EPS A
+2,CC,1002,Luis,Perez,1978-09-30,M,Bogotá,EPS B
+3,CC,1003,Maria,Lopez,1992-01-15,F,Soacha,EPS A
+4,CC,1004,Carlos,Ruiz,1968-07-21,M,Bogotá,EPS C
+5,CC,1005,Laura,Torres,2001-11-05,F,Chía,EPS B
+5,CC,1005,Laura,Torres,2001-11-05,F,Chía,EPS B
